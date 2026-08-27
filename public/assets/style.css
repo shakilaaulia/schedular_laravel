@@ -1,0 +1,59 @@
+:root {
+    --bs-body-font-family: 'Montserrat', sans-serif;
+
+}
+
+.form-control-login {
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  border-radius: 50px;
+}
+
+.form-control-login .input-icon{
+    position: absolute;
+}
+
+.form-control{
+  border-color: #00C1F0;
+}
+
+.form-select{
+  border-color: #00C1F0;
+}
+
+.TableBody{
+  --bs-table-color: #434343;
+  font-weight: lighter;
+}
+
+.TableHeader{
+--bs-table-bg:#00C1F0;
+--bs-table-color: white;
+}
+
+.btn {
+  background-color: #00C1F0;
+  border-color: #00C1F0
+}
+
+.table th {
+  font-size: medium;
+}
+
+.table td {
+  font-size: medium;
+}
+
+.table-user th {
+  font-size: small;
+}
+
+.table-user td {
+  font-size: small;
+}
+
+.custom-card-body {
+  padding-top: 5px;
+  padding-bottom: 5px; 
+}
+ 

@@ -1,0 +1,44 @@
+.cust-card {
+    color: #fff;
+}
+
+.bg-c-blue1 {
+    background: linear-gradient(45deg,#1CBBF2,#73b4ff);
+}
+
+.bg-c-blue2 {
+    background: linear-gradient(45deg,#2C98F0,#73b4ff);
+}
+
+.bg-c-blue3 {
+    background: linear-gradient(45deg,#56E3F5,#73b4ff);
+}
+
+
+
+.card-a {
+    border-radius: 5px;
+    -webkit-box-shadow: 0 1px 2.94px 0.06px rgba(4,26,55,0.16);
+    box-shadow: 0 1px 2.94px 0.06px rgba(4,26,55,0.16);
+    border: none;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.card-a .card-block {
+    padding: 25px;
+}
+
+.order-card i {
+    font-size: 26px;
+}
+
+.f-left {
+    float: left;
+}
+
+.f-right {
+    float: right;
+}
